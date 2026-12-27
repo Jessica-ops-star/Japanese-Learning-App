@@ -1,0 +1,232 @@
+import { VocabEntry } from '../types';
+import { KanjiCharMeta } from './n5_kanji_lessons_1_2';
+
+export const N4_KANJI_CHARS_19_20: KanjiCharMeta[] = [
+  // Lesson 19 (289–304)
+  { kanji: '味', lesson: 19, number: 289, onYomi: 'み', kunYomi: 'あじ', meaning: 'taste' },
+  { kanji: '和', lesson: 19, number: 290, onYomi: 'わ、お', kunYomi: 'やわ、なご', meaning: 'harmony / Japanese' },
+  { kanji: '洋', lesson: 19, number: 291, onYomi: 'よう', kunYomi: '', meaning: 'ocean / Western' },
+  { kanji: '室', lesson: 19, number: 292, onYomi: 'しつ', kunYomi: 'むろ', meaning: 'room' },
+  { kanji: '英', lesson: 19, number: 293, onYomi: 'えい', kunYomi: '', meaning: 'English / excellent' },
+  { kanji: '世', lesson: 19, number: 294, onYomi: 'せ、せい', kunYomi: 'よ', meaning: 'world' },
+  { kanji: '界', lesson: 19, number: 295, onYomi: 'かい', kunYomi: '', meaning: 'boundary' },
+  { kanji: '度', lesson: 19, number: 296, onYomi: 'ど、たく、と', kunYomi: 'たび', meaning: 'times / degrees' },
+  { kanji: '回', lesson: 19, number: 297, onYomi: 'かい、え', kunYomi: 'まわ', meaning: 'to turn round' },
+  { kanji: '用', lesson: 19, number: 298, onYomi: 'よう', kunYomi: 'もち', meaning: 'to use' },
+  { kanji: '民', lesson: 19, number: 299, onYomi: 'みん', kunYomi: 'たみ', meaning: 'people' },
+  { kanji: '注', lesson: 19, number: 300, onYomi: 'ちゅう', kunYomi: 'そそ', meaning: 'to pour' },
+  { kanji: '意', lesson: 19, number: 301, onYomi: 'い', kunYomi: '', meaning: 'mind' },
+  { kanji: '文', lesson: 19, number: 302, onYomi: 'ぶん、もん', kunYomi: 'ふみ', meaning: 'sentence / character' },
+  { kanji: '字', lesson: 19, number: 303, onYomi: 'じ', kunYomi: 'あざ', meaning: 'letter / character' },
+  { kanji: '漢', lesson: 19, number: 304, onYomi: 'かん', kunYomi: '', meaning: 'China' },
+  // Lesson 20 (305–320)
+  { kanji: '場', lesson: 20, number: 305, onYomi: 'じょう', kunYomi: 'ば', meaning: 'place' },
+  { kanji: '戸', lesson: 20, number: 306, onYomi: 'こ', kunYomi: 'と、ど', meaning: 'door' },
+  { kanji: '所', lesson: 20, number: 307, onYomi: 'しょ、じょ', kunYomi: 'ところ、どころ', meaning: 'place' },
+  { kanji: '屋', lesson: 20, number: 308, onYomi: 'おく', kunYomi: 'や', meaning: 'roof / shop' },
+  { kanji: '堂', lesson: 20, number: 309, onYomi: 'どう', kunYomi: '', meaning: 'hall' },
+  { kanji: '都', lesson: 20, number: 310, onYomi: 'と、つ', kunYomi: 'みやこ', meaning: 'metropolis' },
+  { kanji: '県', lesson: 20, number: 311, onYomi: 'けん', kunYomi: '', meaning: 'prefecture' },
+  { kanji: '区', lesson: 20, number: 312, onYomi: 'く', kunYomi: '', meaning: 'zone' },
+  { kanji: '池', lesson: 20, number: 313, onYomi: 'ち', kunYomi: 'いけ', meaning: 'pond' },
+  { kanji: '発', lesson: 20, number: 314, onYomi: 'はつ、ぱつ、はっ、ほっ、ほつ', kunYomi: '', meaning: 'to start / to reveal' },
+  { kanji: '建', lesson: 20, number: 315, onYomi: 'けん、こん', kunYomi: 'た、だ', meaning: 'to build' },
+  { kanji: '物', lesson: 20, number: 316, onYomi: 'ぶつ、もつ', kunYomi: 'もの', meaning: 'thing' },
+  { kanji: '品', lesson: 20, number: 317, onYomi: 'ひん', kunYomi: 'しな', meaning: 'goods' },
+  { kanji: '旅', lesson: 20, number: 318, onYomi: 'りょ', kunYomi: 'たび', meaning: 'travel' },
+  { kanji: '通', lesson: 20, number: 319, onYomi: 'つう、つ', kunYomi: 'とお、かよ', meaning: 'to pass / to commute' },
+  { kanji: '進', lesson: 20, number: 320, onYomi: 'しん', kunYomi: 'すす', meaning: 'to advance' },
+];
+
+export const N4_KANJI_LESSON_19: VocabEntry[] = [
+  // 289 味
+  { id: 'n4-k-19-1', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '味', kanji: '味', reading: 'あじ', meaning: 'taste' },
+  { id: 'n4-k-19-2', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '味', kanji: '意味', reading: 'いみ', meaning: 'meaning' },
+  { id: 'n4-k-19-3', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '味', kanji: '興味', reading: 'きょうみ', meaning: 'interest' },
+  { id: 'n4-k-19-4', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '味', kanji: '趣味', reading: 'しゅみ', meaning: 'hobby' },
+  // 290 和
+  { id: 'n4-k-19-5', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '和', kanji: '和食', reading: 'わしょく', meaning: 'Japanese food' },
+  { id: 'n4-k-19-6', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '和', kanji: '和室', reading: 'わしつ', meaning: 'Japanese-style room' },
+  { id: 'n4-k-19-7', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '和', kanji: '平和', reading: 'へいわ', meaning: 'peace' },
+  { id: 'n4-k-19-8', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '和', kanji: '和英辞典', reading: 'わえいじてん', meaning: 'Japanese-English dictionary' },
+  // 291 洋
+  { id: 'n4-k-19-9', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '洋', kanji: '洋服', reading: 'ようふく', meaning: 'Western clothes' },
+  { id: 'n4-k-19-10', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '洋', kanji: '洋食', reading: 'ようしょく', meaning: 'Western food' },
+  { id: 'n4-k-19-11', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '洋', kanji: '太平洋', reading: 'たいへいよう', meaning: 'the Pacific Ocean' },
+  // 292 室
+  { id: 'n4-k-19-12', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '室', kanji: '教室', reading: 'きょうしつ', meaning: 'classroom' },
+  { id: 'n4-k-19-13', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '室', kanji: '研究室', reading: 'けんきゅうしつ', meaning: 'research room' },
+  { id: 'n4-k-19-14', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '室', kanji: '和室', reading: 'わしつ', meaning: 'Japanese-style room' },
+  // 293 英
+  { id: 'n4-k-19-15', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '英', kanji: '英語', reading: 'えいご', meaning: 'English' },
+  { id: 'n4-k-19-16', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '英', kanji: '英会話', reading: 'えいかいわ', meaning: 'English conversation' },
+  { id: 'n4-k-19-17', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '英', kanji: '英国', reading: 'えいこく', meaning: 'United Kingdom' },
+  // 294 世
+  { id: 'n4-k-19-18', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '世', kanji: '世界', reading: 'せかい', meaning: 'the world' },
+  { id: 'n4-k-19-19', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '世', kanji: '世話', reading: 'せわ', meaning: 'care' },
+  { id: 'n4-k-19-20', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '世', kanji: '世紀', reading: 'せいき', meaning: 'century' },
+  // 295 界
+  { id: 'n4-k-19-21', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '界', kanji: '世界', reading: 'せかい', meaning: 'the world' },
+  { id: 'n4-k-19-22', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '界', kanji: '限界', reading: 'げんかい', meaning: 'limit' },
+  // 296 度
+  { id: 'n4-k-19-23', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '度', kanji: '一度', reading: 'いちど', meaning: 'once' },
+  { id: 'n4-k-19-24', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '度', kanji: '今度', reading: 'こんど', meaning: 'next time' },
+  { id: 'n4-k-19-25', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '度', kanji: '温度', reading: 'おんど', meaning: 'temperature' },
+  // 297 回
+  { id: 'n4-k-19-26', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '回', kanji: '一回', reading: 'いっかい', meaning: 'once' },
+  { id: 'n4-k-19-27', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '回', kanji: '回る', reading: 'まわる', meaning: 'to turn' },
+  // 298 用
+  { id: 'n4-k-19-28', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '用', kanji: '用事', reading: 'ようじ', meaning: 'errand' },
+  { id: 'n4-k-19-29', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '用', kanji: '用意する', reading: 'よういする', meaning: 'to prepare' },
+  { id: 'n4-k-19-30', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '用', kanji: '利用する', reading: 'りようする', meaning: 'to use' },
+  // 299 民
+  { id: 'n4-k-19-31', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '民', kanji: '市民', reading: 'しみん', meaning: 'citizen' },
+  { id: 'n4-k-19-32', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '民', kanji: '国民', reading: 'こくみん', meaning: 'people; nation' },
+  // 300 注
+  { id: 'n4-k-19-33', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '注', kanji: '注意する', reading: 'ちゅういする', meaning: 'to watch out' },
+  { id: 'n4-k-19-34', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '注', kanji: '注文する', reading: 'ちゅうもんする', meaning: 'to order' },
+  // 301 意
+  { id: 'n4-k-19-35', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '意', kanji: '意味', reading: 'いみ', meaning: 'meaning' },
+  { id: 'n4-k-19-36', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '意', kanji: '意見', reading: 'いけん', meaning: 'opinion' },
+  // 302 文
+  { id: 'n4-k-19-37', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '文', kanji: '文学', reading: 'ぶんがく', meaning: 'literature' },
+  { id: 'n4-k-19-38', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '文', kanji: '作文', reading: 'さくぶん', meaning: 'composition' },
+  // 303 字
+  { id: 'n4-k-19-39', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '字', kanji: '漢字', reading: 'かんじ', meaning: 'Chinese character' },
+  { id: 'n4-k-19-40', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '字', kanji: '文字', reading: 'もじ', meaning: 'letter; character' },
+  // 304 漢
+  { id: 'n4-k-19-41', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '漢', kanji: '漢字', reading: 'かんじ', meaning: 'Chinese character' },
+  { id: 'n4-k-19-42', level: 'N4', section: 'kanji', lesson: 19, mainKanji: '漢', kanji: '漢和辞典', reading: 'かんわじてん', meaning: 'kanji dictionary' },
+];
+
+export const N4_KANJI_LESSON_20: VocabEntry[] = [
+  // 305 場
+  { id: 'n4-k-20-1', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '場', kanji: '場所', reading: 'ばしょ', meaning: 'place' },
+  { id: 'n4-k-20-2', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '場', kanji: '場合', reading: 'ばあい', meaning: 'case' },
+  { id: 'n4-k-20-3', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '場', kanji: '会場', reading: 'かいじょう', meaning: 'meeting place' },
+  { id: 'n4-k-20-4', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '場', kanji: '工場', reading: 'こうじょう', meaning: 'factory' },
+  { id: 'n4-k-20-5', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '場', kanji: '売り場', reading: 'うりば', meaning: 'counter; shop' },
+  { id: 'n4-k-20-6', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '場', kanji: '駐車場', reading: 'ちゅうしゃじょう', meaning: 'parking area' },
+  { id: 'n4-k-20-7', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '場', kanji: '広場', reading: 'ひろば', meaning: 'square; open space' },
+  { id: 'n4-k-20-8', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '場', kanji: '市場', reading: 'いちば', meaning: 'market' },
+  // 306 戸
+  { id: 'n4-k-20-9', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '戸', kanji: '戸', reading: 'と', meaning: 'door' },
+  { id: 'n4-k-20-10', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '戸', kanji: '戸棚', reading: 'とだな', meaning: 'cupboard' },
+  { id: 'n4-k-20-11', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '戸', kanji: '井戸', reading: 'いど', meaning: 'well' },
+  { id: 'n4-k-20-12', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '戸', kanji: '戸締まり', reading: 'とじまり', meaning: 'locking up' },
+  { id: 'n4-k-20-13', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '戸', kanji: '網戸', reading: 'あみど', meaning: 'screen door' },
+  { id: 'n4-k-20-14', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '戸', kanji: '江戸時代', reading: 'えどじだい', meaning: 'Edo period' },
+  { id: 'n4-k-20-15', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '戸', kanji: '戸籍', reading: 'こせき', meaning: 'family register' },
+  // 307 所
+  { id: 'n4-k-20-16', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '所', kanji: 'どんな所', reading: 'どんなところ', meaning: 'what kind of place' },
+  { id: 'n4-k-20-17', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '所', kanji: '台所', reading: 'だいどころ', meaning: 'kitchen' },
+  { id: 'n4-k-20-18', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '所', kanji: '住所', reading: 'じゅうしょ', meaning: 'address' },
+  { id: 'n4-k-20-19', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '所', kanji: '近所', reading: 'きんじょ', meaning: 'neighborhood' },
+  { id: 'n4-k-20-20', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '所', kanji: '場所', reading: 'ばしょ', meaning: 'place' },
+  { id: 'n4-k-20-21', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '所', kanji: '事務所', reading: 'じむしょ', meaning: 'office' },
+  { id: 'n4-k-20-22', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '所', kanji: '市役所', reading: 'しやくしょ', meaning: 'city hall' },
+  // 308 屋
+  { id: 'n4-k-20-23', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '屋', kanji: '本屋', reading: 'ほんや', meaning: 'bookstore' },
+  { id: 'n4-k-20-24', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '屋', kanji: '屋上', reading: 'おくじょう', meaning: 'rooftop' },
+  { id: 'n4-k-20-25', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '屋', kanji: '八百屋', reading: 'やおや', meaning: 'vegetable shop' },
+  { id: 'n4-k-20-26', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '屋', kanji: '部屋', reading: 'へや', meaning: 'room' },
+  { id: 'n4-k-20-27', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '屋', kanji: '床屋', reading: 'とこや', meaning: 'barber shop' },
+  { id: 'n4-k-20-28', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '屋', kanji: '屋根', reading: 'やね', meaning: 'roof' },
+  { id: 'n4-k-20-29', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '屋', kanji: '名古屋', reading: 'なごや', meaning: 'Nagoya' },
+  { id: 'n4-k-20-30', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '屋', kanji: '酒屋', reading: 'さかや', meaning: 'liquor store' },
+  // 309 堂
+  { id: 'n4-k-20-31', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '堂', kanji: '食堂', reading: 'しょくどう', meaning: 'cafeteria' },
+  { id: 'n4-k-20-32', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '堂', kanji: '講堂', reading: 'こうどう', meaning: 'lecture hall' },
+  { id: 'n4-k-20-33', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '堂', kanji: '堂々と', reading: 'どうどうと', meaning: 'in a dignified manner' },
+  { id: 'n4-k-20-34', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '堂', kanji: '公会堂', reading: 'こうかいどう', meaning: 'public hall' },
+  { id: 'n4-k-20-35', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '堂', kanji: '国会議事堂', reading: 'こっかいぎじどう', meaning: 'the Diet building' },
+  // 310 都
+  { id: 'n4-k-20-36', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '都', kanji: '東京都', reading: 'とうきょうと', meaning: 'Metropolis of Tokyo' },
+  { id: 'n4-k-20-37', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '都', kanji: '首都', reading: 'しゅと', meaning: 'capital' },
+  { id: 'n4-k-20-38', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '都', kanji: '都合', reading: 'つごう', meaning: 'convenience' },
+  { id: 'n4-k-20-39', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '都', kanji: '京都', reading: 'きょうと', meaning: 'Kyoto' },
+  { id: 'n4-k-20-40', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '都', kanji: '都会', reading: 'とかい', meaning: 'city' },
+  { id: 'n4-k-20-41', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '都', kanji: '都', reading: 'みやこ', meaning: 'capital' },
+  { id: 'n4-k-20-42', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '都', kanji: '都心', reading: 'としん', meaning: 'center of a city' },
+  // 311 県
+  { id: 'n4-k-20-43', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '県', kanji: '長野県', reading: 'ながのけん', meaning: 'Nagano Prefecture' },
+  { id: 'n4-k-20-44', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '県', kanji: '県庁', reading: 'けんちょう', meaning: 'prefectural office' },
+  { id: 'n4-k-20-45', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '県', kanji: '県知事', reading: 'けんちじ', meaning: 'governor' },
+  { id: 'n4-k-20-46', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '県', kanji: '県立', reading: 'けんりつ', meaning: 'prefectural' },
+  { id: 'n4-k-20-47', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '県', kanji: '都道府県', reading: 'とどうふけん', meaning: 'prefectures' },
+  // 312 区
+  { id: 'n4-k-20-48', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '区', kanji: '北区', reading: 'きたく', meaning: 'Kita Ward' },
+  { id: 'n4-k-20-49', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '区', kanji: '区切る', reading: 'くぎる', meaning: 'to divide' },
+  { id: 'n4-k-20-50', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '区', kanji: '区域', reading: 'くいき', meaning: 'district' },
+  { id: 'n4-k-20-51', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '区', kanji: '地区', reading: 'ちく', meaning: 'area' },
+  { id: 'n4-k-20-52', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '区', kanji: '区役所', reading: 'くやくしょ', meaning: 'ward office' },
+  { id: 'n4-k-20-53', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '区', kanji: '区別する', reading: 'くべつする', meaning: 'to differentiate' },
+  { id: 'n4-k-20-54', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '区', kanji: '区間', reading: 'くかん', meaning: 'section' },
+  // 313 池
+  { id: 'n4-k-20-55', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '池', kanji: '池', reading: 'いけ', meaning: 'pond' },
+  { id: 'n4-k-20-56', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '池', kanji: '電池', reading: 'でんち', meaning: 'battery' },
+  { id: 'n4-k-20-57', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '池', kanji: '溜め池', reading: 'ためいけ', meaning: 'irrigation pond' },
+  { id: 'n4-k-20-58', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '池', kanji: '貯水池', reading: 'ちょすいち', meaning: 'reservoir' },
+  { id: 'n4-k-20-59', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '池', kanji: '用水池', reading: 'ようすいち', meaning: 'reservoir' },
+  // 314 発
+  { id: 'n4-k-20-60', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '発', kanji: '発音', reading: 'はつおん', meaning: 'pronunciation' },
+  { id: 'n4-k-20-61', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '発', kanji: '出発', reading: 'しゅっぱつ', meaning: 'departure' },
+  { id: 'n4-k-20-62', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '発', kanji: '発表', reading: 'はっぴょう', meaning: 'presentation' },
+  { id: 'n4-k-20-63', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '発', kanji: '発明', reading: 'はつめい', meaning: 'invention' },
+  { id: 'n4-k-20-64', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '発', kanji: '発見', reading: 'はっけん', meaning: 'discovery' },
+  { id: 'n4-k-20-65', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '発', kanji: '発売', reading: 'はつばい', meaning: 'putting on the market' },
+  { id: 'n4-k-20-66', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '発', kanji: '始発', reading: 'しはつ', meaning: 'first train of the day' },
+  { id: 'n4-k-20-67', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '発', kanji: '発足', reading: 'ほっそく', meaning: 'inauguration' },
+  // 315 建
+  { id: 'n4-k-20-68', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '建', kanji: '建てる', reading: 'たてる', meaning: 'to build' },
+  { id: 'n4-k-20-69', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '建', kanji: '建物', reading: 'たてもの', meaning: 'building' },
+  { id: 'n4-k-20-70', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '建', kanji: '建つ', reading: 'たつ', meaning: 'to be built' },
+  { id: 'n4-k-20-71', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '建', kanji: '建設', reading: 'けんせつ', meaning: 'construction' },
+  { id: 'n4-k-20-72', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '建', kanji: '建築', reading: 'けんちく', meaning: 'architecture' },
+  { id: 'n4-k-20-73', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '建', kanji: '二階建て', reading: 'にかいだて', meaning: 'two-story' },
+  { id: 'n4-k-20-74', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '建', kanji: '建国', reading: 'けんこく', meaning: 'founding a nation' },
+  { id: 'n4-k-20-75', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '建', kanji: '建立', reading: 'こんりゅう', meaning: 'building (temples, etc.)' },
+  // 316 物
+  { id: 'n4-k-20-76', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '物', kanji: '物', reading: 'もの', meaning: 'thing' },
+  { id: 'n4-k-20-77', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '物', kanji: '食べ物', reading: 'たべもの', meaning: 'food' },
+  { id: 'n4-k-20-78', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '物', kanji: '飲み物', reading: 'のみもの', meaning: 'drink' },
+  { id: 'n4-k-20-79', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '物', kanji: '買い物', reading: 'かいもの', meaning: 'shopping' },
+  { id: 'n4-k-20-80', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '物', kanji: '着物', reading: 'きもの', meaning: 'kimono' },
+  { id: 'n4-k-20-81', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '物', kanji: '動物', reading: 'どうぶつ', meaning: 'animal' },
+  { id: 'n4-k-20-82', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '物', kanji: '建物', reading: 'たてもの', meaning: 'building' },
+  { id: 'n4-k-20-83', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '物', kanji: '果物', reading: 'くだもの', meaning: 'fruit' },
+  { id: 'n4-k-20-84', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '物', kanji: '荷物', reading: 'にもつ', meaning: 'baggage' },
+  // 317 品
+  { id: 'n4-k-20-85', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '品', kanji: '品物', reading: 'しなもの', meaning: 'goods' },
+  { id: 'n4-k-20-86', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '品', kanji: '日用品', reading: 'にちようひん', meaning: 'daily necessities' },
+  { id: 'n4-k-20-87', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '品', kanji: '製品', reading: 'せいひん', meaning: 'product' },
+  { id: 'n4-k-20-88', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '品', kanji: '必需品', reading: 'ひつじゅひん', meaning: 'necessity' },
+  { id: 'n4-k-20-89', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '品', kanji: '作品', reading: 'さくひん', meaning: 'artistic piece' },
+  { id: 'n4-k-20-90', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '品', kanji: '上品な', reading: 'じょうひんな', meaning: 'elegant' },
+  { id: 'n4-k-20-91', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '品', kanji: '下品な', reading: 'げひんな', meaning: 'vulgar' },
+  { id: 'n4-k-20-92', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '品', kanji: '食料品', reading: 'しょくりょうひん', meaning: 'groceries' },
+  // 318 旅
+  { id: 'n4-k-20-93', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '旅', kanji: '旅行', reading: 'りょこう', meaning: 'travel' },
+  { id: 'n4-k-20-94', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '旅', kanji: '旅館', reading: 'りょかん', meaning: 'Japanese inn' },
+  { id: 'n4-k-20-95', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '旅', kanji: '旅券', reading: 'りょけん', meaning: 'passport' },
+  { id: 'n4-k-20-96', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '旅', kanji: '旅', reading: 'たび', meaning: 'journey' },
+  { id: 'n4-k-20-97', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '旅', kanji: '一人旅', reading: 'ひとりたび', meaning: 'traveling alone' },
+  { id: 'n4-k-20-98', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '旅', kanji: '旅費', reading: 'りょひ', meaning: 'travel expense' },
+  // 319 通
+  { id: 'n4-k-20-99', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '通', kanji: '通る', reading: 'とおる', meaning: 'to go through; to pass' },
+  { id: 'n4-k-20-100', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '通', kanji: '通う', reading: 'かよう', meaning: 'to commute' },
+  { id: 'n4-k-20-101', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '通', kanji: '通り', reading: 'とおり', meaning: 'street' },
+  { id: 'n4-k-20-102', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '通', kanji: '交通', reading: 'こうつう', meaning: 'traffic' },
+  { id: 'n4-k-20-103', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '通', kanji: '通訳', reading: 'つうやく', meaning: 'interpretation' },
+  { id: 'n4-k-20-104', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '通', kanji: '普通の', reading: 'ふつうの', meaning: 'ordinary' },
+  { id: 'n4-k-20-105', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '通', kanji: '通学', reading: 'つうがく', meaning: 'going to school' },
+  { id: 'n4-k-20-106', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '通', kanji: '通勤', reading: 'つうきん', meaning: 'going to work' },
+  // 320 進
+  { id: 'n4-k-20-107', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '進', kanji: '進む', reading: 'すすむ', meaning: '(something) advances' },
+  { id: 'n4-k-20-108', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '進', kanji: '進める', reading: 'すすめる', meaning: 'to advance (something)' },
+  { id: 'n4-k-20-109', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '進', kanji: '進学', reading: 'しんがく', meaning: 'proceeding to higher education' },
+  { id: 'n4-k-20-110', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '進', kanji: '進歩', reading: 'しんぽ', meaning: 'progress' },
+  { id: 'n4-k-20-111', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '進', kanji: '進化', reading: 'しんか', meaning: 'evolution' },
+  { id: 'n4-k-20-112', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '進', kanji: '昇進', reading: 'しょうしん', meaning: 'promotion' },
+  { id: 'n4-k-20-113', level: 'N4', section: 'kanji', lesson: 20, mainKanji: '進', kanji: '先進国', reading: 'せんしんこく', meaning: 'advanced country' },
+];
